@@ -1,0 +1,4 @@
+interface:
+  display_name: "Independent Site SEO+GEO"
+  short_description: "独立站 SEO+GEO 增长诊断与执行计划落地系统"
+  default_prompt: "Use $independent-site-seo-geo to diagnose an independent website and produce an SEO+GEO execution plan."

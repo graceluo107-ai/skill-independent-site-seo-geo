@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "generated": "2026-12-03",
+  "repository": "graceluo107-ai/skill-independent-site-seo-geo",
+  "skills": [
+    {
+      "folder": "independent-site-seo-geo",
+      "name": "independent-site-seo-geo",
+      "description": "Build practical SEO+GEO execution systems for independent websites, foreign-trade sites, Shopify/WordPress ecommerce sites, and B2B/B2C cross-border projects. Use when Codex is asked to diagnose an independent site, plan SEO/GEO growth, create keyword maps, assign keywords to page types, design site architecture before building, optimize TDKU/page structure, plan topic clusters, convert SEO articles into GEO-friendly content, evaluate backlinks/guest posts, or produce 7-day/30-day execution plans.",
+      "files": [
+        {
+          "path": "agents/openai.yaml",
+          "bytes": 259,
+          "sha256": "199de50f5b8cfe45a3bd64c53a146bdc9556e88532b03ef44431a63392f81100"
+        },
+        {
+          "path": "references/backlink-quality-checklist.md",
+          "bytes": 2841,
+          "sha256": "67e4858aaf5261e717deedffb198d7ed52c82346db16a0f524d63a5d689e1a1e"
+        },
+        {
+          "path": "references/execution-sop.md",
+          "bytes": 8643,
+          "sha256": "8380fdb13f0840a00d5a32d5681e657ad9df8d13d7c519248bac1fe695699b12"
+        },
+        {
+          "path": "references/page-content-templates.md",
+          "bytes": 6334,
+          "sha256": "3289a97ff85494be131c11c66be1a25bc2da8026e7d2b1e8f024fd020483331f"
+        },
+        {
+          "path": "SKILL.md",
+          "bytes": 4831,
+          "sha256": "201e0e458beea4907422c210f43b86b27c20033eb31e96ce642e6b39dc0510b9"
+        }
+      ],
+      "licenses": []
+    }
+  ]
+}
